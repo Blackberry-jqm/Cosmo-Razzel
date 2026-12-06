@@ -1,2 +1,7 @@
-# Cosmo-Razzel
-Trans FTM | 20 yrs old | Fictionkin | just a silly lil guy when you get to know me | I love making friends !! | Musicholic | DNI list: Pedos, creeps, Trump/Ice supporters, AI supporters, Homo/Transphobes, overall assholes | I block freely so don't be offended please !!
+⠀✦•┈๑⋅⋯ ⋯⋅๑┈•✦✦•┈๑⋅⋯ ⋯⋅๑┈•✦✦•┈๑⋅⋯ ⋯⋅๑┈•✦
+︵⠀𝓟 𝑖𝑒𝑟𝑟𝑜𝑡  ⠀◌Ⳋ𝅄
+ ♡    ˚. ᵎᵎ 𝓣 𝑎𝑘𝑒𝑛  
+۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱꒱ 20 ყᥱαrꢺ 𑄜f αgᥱ ˚. ᵎᵎ
+      ⡞⠳⣄⣀⣠⠞⢷
+   ˚.🌹 ᵎᵎ 𑫙𑈙Ꭵ: υກɗ𝚎𐑩 18, ჩ𐐫ო𐐫ρჩ𐐫ɓ𝚎𑂘, ᡶ𐑩ᨡກ𑂘ρჩ𐐫ɓ𝚎𑂘, ოᨡꤞᨡ, 𐑩ᨡ𐐽ιᩚ𑂘ᡶ, 𝚎ᡶ𐐽 ♡ ͜𓏼✚
+✦•┈๑⋅⋯ ⋯⋅๑┈•✦✦•┈๑⋅⋯ ⋯⋅๑┈•✦✦•┈๑⋅⋯ ⋯⋅๑┈•✦
